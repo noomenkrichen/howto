@@ -1,0 +1,5 @@
+Other useful commands:
+- sudo -i — Open a root login shell (recommended).
+- sudo su — Switch to root.
+- sudo command — Execute one command as root.
+- exit — Return to your normal user.
